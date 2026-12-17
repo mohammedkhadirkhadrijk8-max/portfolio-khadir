@@ -46,3 +46,16 @@ for (const fork of forks) {
   document.querySelector('#forks').append(link)
 }
 render()
+
+const sceneButtons = document.querySelectorAll('.dock button')
+const scenes = document.querySelectorAll('.scenery img')
+sceneButtons.forEach((button, index) => {
+  button.addEventListener('click', () => {
+    sceneButtons.forEach((item, position) => {
+      const selected = position === index
+      item.setAttribute('aria-pressed', String(selected))
+      scenes[position].classList.toggle('active', selected)
+    })
+    document.getElementById('scene').textContent = button.dataset.caption
+  })
+})
