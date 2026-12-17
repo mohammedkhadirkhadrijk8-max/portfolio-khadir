@@ -72,12 +72,12 @@ input{width:100%}
 footer div:last-child{font-size:14px;gap:16px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-nav{margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);background:linear-gradient(#000e,#0008 55%,transparent)}
+nav{margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);background:linear-gradient(#000e,#000b 58%,transparent)}
 nav a:not(.contact){text-shadow:0 1px 5px #000}
 @media(max-width:760px){
 header{background-image:linear-gradient(0deg,#050605 0 41%,#050605cb 58%,transparent 77%),url(assets/helmet.jpg)}
 }
 @media(min-width:761px) and (max-aspect-ratio: 13/10){
 header{background-position:center,center,39% center}
-.intro p{background:#080808bd;padding:8px}
+.intro p{text-shadow:0 2px 4px #000}
 }
