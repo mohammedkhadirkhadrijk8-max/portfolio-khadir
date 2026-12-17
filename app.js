@@ -1,4 +1,4 @@
-const search = document.querySelector('input')
+const search = document.querySelector('#archive input')
 const category = document.querySelector('select')
 const more = document.querySelector('#more')
 const list = document.querySelector('#list')
@@ -24,7 +24,7 @@ function render() {
     list.append(link)
   }
   if (!matches.length) list.textContent = 'No matches. Try a different term or choose All fields.'
-  document.querySelector('output').textContent = list.childElementCount + ' of ' + matches.length
+  document.querySelector('#archive output').textContent = list.childElementCount + ' of ' + matches.length
   more.hidden = matches.length <= limit
 }
 function resetResults() {
@@ -46,16 +46,3 @@ for (const fork of forks) {
   document.querySelector('#forks').append(link)
 }
 render()
-
-const sceneButtons = document.querySelectorAll('.dock button')
-const scenes = document.querySelectorAll('.scenery img')
-sceneButtons.forEach((button, index) => {
-  button.addEventListener('click', () => {
-    sceneButtons.forEach((item, position) => {
-      const selected = position === index
-      item.setAttribute('aria-pressed', String(selected))
-      scenes[position].classList.toggle('active', selected)
-    })
-    document.getElementById('scene').textContent = button.dataset.caption
-  })
-})

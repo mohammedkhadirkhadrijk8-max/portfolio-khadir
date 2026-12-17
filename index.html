@@ -2,38 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohammed Khadir Khadri JK — AI &amp; Machine Learning</title>
+<link rel="icon" href="assets/mk-helmet.png"><title>Mohammed Khadir Khadri JK — AI &amp; Machine Learning</title>
 <meta name="description" content="Explore Mohammed Khadir Khadri JK’s work in machine learning, wireless receivers, computer vision and motorsport simulation.">
-<meta name="theme-color" content="#080e1b">
-<meta property="og:image" content="https://portfolio-khadir.vercel.app/assets/car.jpg">
-<link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#000000">
+<meta property="og:image" content="assets/mk.png">
 <link rel="stylesheet" href="style.css">
 <script defer src="projects.js"></script><script defer src="app.js"></script>
 </head>
 <body>
-<header id="top">
-<div class="scenery" aria-hidden="true">
-<img class="active" src="assets/car.jpg" alt="" fetchpriority="high">
-<img src="assets/maxhelmet.jpg" alt="">
-<img src="assets/engine.jpg" alt="">
-</div>
-<nav class="glass"><a class="logo" href="#top" aria-label="Home">MK</a><a href="#archive">Projects</a><a href="#garage">Garage</a><a href="#about">About</a><a class="contact" href="#contact">Contact ↗</a></nav>
-<div class="intro">
-<div class="label"><b></b> AI &amp; machine learning · Bengaluru</div>
-<h1>Mohammed<br><em>Khadir</em><br>Khadri JK</h1>
-<p>I build machine learning systems for moving vehicles, from race simulations to wireless receivers.</p>
-<a class="button" href="#work">Explore my work <span>↓</span></a>
-</div>
-<div class="footline">
-<div class="dock glass" role="group" aria-label="Choose a motorsport scene">
-<button type="button" aria-pressed="true" data-caption="Red Bull Racing · RB21 concept"><img alt="" src="assets/car.jpg">Car</button>
-<button type="button" aria-pressed="false" data-caption="Verstappen · Lion helmet"><img alt="" src="assets/maxhelmet.jpg">Helmet</button>
-<button type="button" aria-pressed="false" data-caption="Workshop · Twin-turbo V8"><img alt="" src="assets/engine.jpg">Engine</button>
-</div>
-<div id="scene" class="label" aria-live="polite">Red Bull Racing · RB21 concept</div>
-</div>
-</header>
-<main>
+<div id="home"><header><svg id="mark" viewBox="0 0 110 50" fill="#cdff00" aria-label="MK"><path d="M0 48 30 3 44 27 76 3 48 47H34L46 29 35 36 28 23 15 43ZM55 47 83 4H96L84 21 105 4H110L87 26 96 47H80L75 33 67 47Z"/></svg><nav><a href="#home">Home</a><a href="#skills">Skills</a><a href="#archive">Projects</a><a href="#contact">Contact</a><a href="https://github.com/mohammedkhadirkhadrijk8-max">GitHub ↗</a></nav><button id="ai" data-show="assistant"><canvas id="orb" width="180" height="180"></canvas>JARVIS</button></header>
+<article><small>AI &amp; ML · ENGINEERING STUDENT</small><h1>Mohammed Khadir<span>.</span></h1><a class="cta primary" href="#archive">View Projects ↓</a><a class="cta glass" href="https://github.com/mohammedkhadirkhadrijk8-max">GitHub Profile ↗</a></article>
+<figure><canvas id="race" width="2700" height="770" aria-label="MK open-wheel racer in a simulated wind tunnel"></canvas><button id="motor" data-show="mechanism" title="Inspect engine" aria-label="Inspect engine"></button></figure>
+<section><button id="pause">Ⅱ Pause</button><label for="speed">WIND</label><input type="range" id="speed" min="0" max="320" value="180"><output>180 km/h</output><button data-show="mechanism">Engine ↗</button></section>
+<footer id="links"><button id="lid" data-show="helmet" aria-label="View MK racing helmet"><img src="assets/mk-helmet.png" alt=""></button><aside><canvas id="clock" width="160" height="160"></canvas><div>Bengaluru, India<time></time></div><a id="weather" href="https://open-meteo.com/" title="Weather by Open-Meteo"><b>— °C</b><em>Updating</em></a></aside><address><a href="mailto:khadirkhadrijk@gmail.com">Email ↗</a><a href="https://github.com/mohammedkhadirkhadrijk8-max">GitHub ↗</a><a href="https://linkedin.com/in/mohammed-khadir-khadri-jk">LinkedIn ↗</a></address></footer></div>
+<main id="portfolio"><section id="skills"><div class="label">Toolkit</div><h2>Skills</h2><div class="grid"><div><h3>Languages</h3><p>Python · JavaScript · C · SQL · HTML/CSS · Shell</p></div><div><h3>AI &amp; Machine Learning</h3><p>TensorFlow · PyTorch · Scikit-learn · CNNs · BiLSTM · NLP · Sionna · OpenCV</p></div><div><h3>Data Science</h3><p>Pandas · NumPy · Matplotlib · Seaborn · FastF1 · Jupyter</p></div><div><h3>Web Development</h3><p>HTML5 · CSS3 · JavaScript · Node.js · REST APIs · React · Three.js</p></div><div><h3>Environments &amp; Tools</h3><p>macOS · Ubuntu · Git · GitHub · VS Code · VMware</p></div><div><h3>Core Domains</h3><p>Robotics · Computer Vision · Time Series · Data Analytics</p></div></div></section>
 <section id="work">
 <div class="label">Featured research &nbsp; / &nbsp; NVIDIA Sionna</div>
 <h2>V2X Neural RX</h2>
@@ -52,18 +34,23 @@
 <div class="label"><b></b> My influences</div>
 <h2>In the garage</h2>
 <div class="duo">
-<article><img loading="lazy" src="assets/mat.jpg" alt="Illustrated portrait of Mat Armstrong">
+<article>
 <h3>Mat Armstrong</h3>
 <p>I love the moment a rebuilt engine fires up for the first time. Mat’s workshop videos make me want to pull a problem apart, understand each piece and get it working again.</p>
 <a href="https://www.youtube.com/channel/UCcLYOTz3ct6_lk9iLToxxAw">Watch Mat’s rebuilds ↗</a></article>
-<article><img loading="lazy" src="assets/max.jpg" alt="Illustrated portrait of Max Verstappen">
+<article>
 <h3>Max Verstappen</h3>
 <p>Watching Max race makes me curious about the decisions behind a lap. How much does a pit stop change the outcome? That’s the kind of question I explore in F1 Race Oracle.</p>
 <a href="https://github.com/mohammedkhadirkhadrijk8-max/f1-race-oracle">Explore F1 Race Oracle ↗</a></article>
 </div>
-<p class="credit">Personal fan artwork · AI-generated portraits and motorsport scenes</p>
+
 </section>
 <section id="about"><div class="label">About me</div><h2>Behind the code</h2><p>I’m Mohammed Khadir Khadri JK, a computer science student specializing in AI and machine learning at Presidency University, Bengaluru. My projects explore how vehicles see, communicate and make decisions. I also build tools for working with text, audio and images.</p><div class="label">Python · PyTorch · TensorFlow · OpenCV · React</div></section>
-</main>
-<footer id="contact"><div class="label">Open to internships &amp; collaborations</div><h2>Get in touch</h2><div><a href="mailto:khadirkhadrijk@gmail.com">Email ↗</a><a href="https://github.com/mohammedkhadirkhadrijk8-max">GitHub ↗</a><a href="https://linkedin.com/in/mohammed-khadir-khadri-jk">LinkedIn ↗</a><a href="#top">Top ↑</a></div></footer>
-</body></html>
+</main><div id="bottom">
+<footer id="contact"><div class="label">Open to internships &amp; collaborations</div><h2>Get in touch</h2><div><a href="mailto:khadirkhadrijk@gmail.com">Email ↗</a><a href="https://github.com/mohammedkhadirkhadrijk8-max">GitHub ↗</a><a href="https://linkedin.com/in/mohammed-khadir-khadri-jk">LinkedIn ↗</a><a href="#home">Top ↑</a></div></footer>
+</div><dialog id="helmet"><form method="dialog"><button>Close ×</button></form><div class="label">MK / 01</div><img src="assets/mk-helmet.png" alt="Carbon black and lime MK racing helmet with a mirrored gold visor"></dialog><dialog id="assistant"><form method="dialog"><button aria-label="Close">Close ×</button></form><h2>JARVIS</h2><p class="label">On-device portfolio assistant</p>
+<div id="chat" role="log"><p>Ask me about Khadir’s work, skills or availability.</p></div>
+<div id="suggest"><button>V2X results</button><button>F1 projects</button><button>Skills</button></div>
+<form id="ask"><input maxlength="300" placeholder="Ask about a project…" aria-label="Question" required><button>Send ↑</button></form>
+<button id="talk">Read aloud · off</button></dialog><dialog id="mechanism"><form method="dialog"><button>Close ×</button></form><h2>Inside the engine</h2><canvas width="600" height="360" id="engine"></canvas>Three-cylinder bank · Slow motion<p>The crankshaft converts the pistons’ linear travel into rotation. The camshaft turns once every two revolutions in this four-stroke illustration.</p><button class="toggle">Pause / Resume</button></dialog>
+<script defer src="midnight.js"></script><script defer src="jarvis.js"></script></body></html>
